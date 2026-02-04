@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+
+# Secrets / credentials (DO NOT COMMIT)
+duolingo_secrets.json
+
+# Duolingo data
+data/language_data.json
+
+#Skill Extractor
+export_skills.py
+export_skills.js
